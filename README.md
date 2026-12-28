@@ -4,15 +4,15 @@ A Vue 3 component library, built as a monorepo with a **Storybook** for isolated
 component docs and a **Playground** app for testing components together in real
 pages. It is published as `@neelameghashyam/ui-kit` on **GitHub Packages**.
 
-- **Components and guides:** [the live Storybook](https://neelameghashyam.github.io/design-system/)
-- **Every component together, in a tab per layer:** [the live playground](https://neelameghashyam.github.io/design-system/playground/)
+- **Components and guides:** [the live Storybook](https://neelameghashyam.github.io/design-system-vue/)
+- **Every component together, in a tab per layer:** [the live playground](https://neelameghashyam.github.io/design-system-vue/playground/)
 - **What changed in each version:** [the changelog](projects/ui-kit/CHANGELOG.md)
 - **How to work on it:** [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## Structure
 
 ```
-design-system/
+design-system-vue/
 ├── projects/
 │   ├── ui-kit/           # the publishable component library
 │   │   ├── .storybook/   # Storybook config
@@ -165,8 +165,8 @@ body {
 them to GitHub Pages on every push to `main`, so your team has a live, browsable
 component catalog without hosting anything yourselves:
 
-- Storybook: https://neelameghashyam.github.io/design-system/
-- Playground: https://neelameghashyam.github.io/design-system/playground/
+- Storybook: https://neelameghashyam.github.io/design-system-vue/
+- Playground: https://neelameghashyam.github.io/design-system-vue/playground/
 
 `npm run build:playground` builds the playground for that address into `dist/playground`.
 

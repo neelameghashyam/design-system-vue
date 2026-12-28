@@ -65,7 +65,7 @@ const validate = ({ name, email }: typeof account.value) => ({
 const nav: NavigationItem[] = [
   { label: 'Overview', to: '/' },
   { label: 'Organisms', to: '/organisms' },
-  { label: 'Resources', children: [{ label: 'Storybook', href: 'https://neelameghashyam.github.io/design-system/', external: true }] },
+  { label: 'Resources', children: [{ label: 'Storybook', href: 'https://neelameghashyam.github.io/design-system-vue/', external: true }] },
 ];
 const sidebar: NavigationItem[] = [
   { label: 'Dashboard', icon: 'panel', to: '/' },
