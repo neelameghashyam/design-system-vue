@@ -3,7 +3,7 @@
 ## Reporting a problem
 
 Please don't open a public issue. Report it privately through
-[a security advisory](https://github.com/neelameghashyam/design-system/security/advisories/new).
+[a security advisory](https://github.com/neelameghashyam/design-system-vue/security/advisories/new).
 You get an answer within five working days. A fix is released as a patch version, and
 the advisory is published once projects have had time to update.
 

@@ -11,8 +11,8 @@ export interface Layer {
   entries: CatalogEntry[];
 }
 
-export const STORYBOOK = 'https://neelameghashyam.github.io/design-system/';
-export const REPOSITORY = 'https://github.com/neelameghashyam/design-system';
+export const STORYBOOK = 'https://neelameghashyam.github.io/design-system-vue/';
+export const REPOSITORY = 'https://github.com/neelameghashyam/design-system-vue';
 
 const kebab = (text: string) => text.replace(/([a-z0-9])([A-Z])/g, '$1-$2').toLowerCase();
 
