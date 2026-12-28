@@ -1928,7 +1928,9 @@ size: Size;
 const __VLS_base_VisuallyHidden: DefineComponent<    {}, {}, {}, {}, {}, ComponentOptionsMixin, ComponentOptionsMixin, {}, string, PublicProps, Readonly<{}> & Readonly<{}>, {}, {}, {}, {}, string, ComponentProvideOptions, true, {}, any>;
 
 // @public (undocumented)
-const __VLS_export_Accordion: <T extends string = string, M extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Accordion<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_Accordion: <T extends string = string, M extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Accordion<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_Accordion<{
         items: AccordionEntry<T>[];
         modelValue?: M extends true ? T[] : T;
@@ -1982,7 +1984,9 @@ max: number;
 const __VLS_export_Button: __VLS_WithSlots_Button<typeof __VLS_base_Button, __VLS_Slots_Button>;
 
 // @public (undocumented)
-const __VLS_export_Calendar: <R extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Calendar<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_Calendar: <R extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Calendar<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_Calendar<{
         modelValue?: (R extends true ? DateRange : string) | null;
         range?: R & boolean;
@@ -2015,7 +2019,9 @@ const __VLS_export_Card: __VLS_WithSlots_Card<typeof __VLS_base_Card, __VLS_Slot
 const __VLS_export_Checkbox: __VLS_WithSlots_Checkbox<typeof __VLS_base_Checkbox, __VLS_Slots_Checkbox>;
 
 // @public (undocumented)
-const __VLS_export_CheckboxGroup: <T extends OptionValue = string>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_CheckboxGroup<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_CheckboxGroup: <T extends OptionValue = string>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_CheckboxGroup<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_CheckboxGroup<{
         modelValue?: T[];
         items: OptionItem<T>[];
@@ -2043,7 +2049,9 @@ const __VLS_export_Chip: __VLS_WithSlots_Chip<typeof __VLS_base_Chip, __VLS_Slot
 const __VLS_export_Collapsible: __VLS_WithSlots_Collapsible<typeof __VLS_base_Collapsible, __VLS_Slots_Collapsible>;
 
 // @public (undocumented)
-const __VLS_export_Combobox: <T extends OptionValue = string, M extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Combobox<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_Combobox: <T extends OptionValue = string, M extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Combobox<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_Combobox<{
         modelValue?: (M extends true ? T[] : T) | null;
         items?: Options<T>;
@@ -2125,7 +2133,9 @@ const __VLS_export_ContextMenu: __VLS_WithSlots_ContextMenu<typeof __VLS_base_Co
 const __VLS_export_DashboardLayout: __VLS_WithSlots_DashboardLayout<typeof __VLS_base_DashboardLayout, __VLS_Slots_DashboardLayout>;
 
 // @public (undocumented)
-const __VLS_export_DataTable: <Row extends object = DataTableRow>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_DataTable<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_DataTable: <Row extends object = DataTableRow>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_DataTable<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_DataTable<{
         columns: DataTableColumn[];
         rows: Row[];
@@ -2172,7 +2182,9 @@ const __VLS_export_DataTable: <Row extends object = DataTableRow>(__VLS_props: N
 };
 
 // @public (undocumented)
-const __VLS_export_DatePicker: <R extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_DatePicker<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_DatePicker: <R extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_DatePicker<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_DatePicker<{
         modelValue?: (R extends true ? DateRange : string) | null;
         range?: R & boolean;
@@ -2200,7 +2212,9 @@ const __VLS_export_DatePicker: <R extends boolean = false>(__VLS_props: NonNulla
 };
 
 // @public (undocumented)
-const __VLS_export_DescriptionList: <K extends string = string>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_DescriptionList<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_DescriptionList: <K extends string = string>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_DescriptionList<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_DescriptionList<{
         items: DescriptionItem<K>[];
         columns?: 1 | 2;
@@ -2254,7 +2268,9 @@ multiple: boolean;
 const __VLS_export_Footer: __VLS_WithSlots_Footer<typeof __VLS_base_Footer, __VLS_Slots_Footer>;
 
 // @public (undocumented)
-const __VLS_export_Form: <State extends object, Output = State>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Form<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_Form: <State extends object, Output = State>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Form<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_Form<{
         modelValue: State;
         schema?: FormSchema<Output>;
@@ -2399,7 +2415,9 @@ showValue: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
 // @public (undocumented)
-const __VLS_export_RadioGroup: <T extends OptionValue = string>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_RadioGroup<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_RadioGroup: <T extends OptionValue = string>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_RadioGroup<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_RadioGroup<{
         modelValue?: T;
         items: OptionItem<T>[];
@@ -2452,7 +2470,9 @@ clearable: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
 // @public (undocumented)
-const __VLS_export_Select: <T extends OptionValue = string, M extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Select<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_Select: <T extends OptionValue = string, M extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Select<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_Select<{
         modelValue?: (M extends true ? T[] : T) | null;
         items: Options<T>;
@@ -2535,7 +2555,9 @@ modelValue: boolean;
 }, {}, {}, {}, string, ComponentProvideOptions, false, {}, any>;
 
 // @public (undocumented)
-const __VLS_export_Tabs: <T extends string = string>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Tabs<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_Tabs: <T extends string = string>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Tabs<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_Tabs<{
         items: TabItem<T>[];
         modelValue?: T;
@@ -2591,7 +2613,9 @@ const __VLS_export_Toggle: __VLS_WithSlots_Toggle<typeof __VLS_base_Toggle, __VL
 const __VLS_export_Tooltip: __VLS_WithSlots_Tooltip<typeof __VLS_base_Tooltip, __VLS_Slots_Tooltip>;
 
 // @public (undocumented)
-const __VLS_export_Tree: <M extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Tree<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit" | "slots">>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
+const __VLS_export_Tree: <M extends boolean = false>(__VLS_props: NonNullable<Awaited<typeof __VLS_setup>>["props"], __VLS_ctx?: __VLS_PrettifyLocal_Tree<Pick<NonNullable<Awaited<typeof __VLS_setup>>, "attrs" | "emit"> & {
+    slots: Partial<NonNullable<Awaited<typeof __VLS_setup>>["slots"]>;
+}>, __VLS_exposed?: NonNullable<Awaited<typeof __VLS_setup>>["expose"], __VLS_setup?: Promise<{
     props: PublicProps & __VLS_PrettifyLocal_Tree<{
         items: TreeNode[];
         modelValue?: M extends true ? string[] : string;
