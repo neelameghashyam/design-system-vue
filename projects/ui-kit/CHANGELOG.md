@@ -10,6 +10,12 @@ version can contain breaking changes, which are listed first.
 - A horizontal Stepper inside a flex or grid layout could still make the page scroll
   sideways, instead of showing only the current step's title.
 
+### Changed
+
+- The generated types of generic components, such as Select and DataTable, now mark slots
+  as optional in an internal helper type. This comes from a Vue tooling update, and
+  needs no changes in your code.
+
 ## 0.6.0
 
 Adds Rating. Nothing was removed or changed, so upgrading needs no changes.
